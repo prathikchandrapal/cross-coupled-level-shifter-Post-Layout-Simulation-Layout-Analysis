@@ -13,8 +13,8 @@ Workflow:
 Project Specifications:
 1. Technology Node: 90nm gpdk,
 2. Low voltage supply: 1.2v,
-3. High voltage supply: 3.3v
-4. Load : 70fF
+3. High voltage supply: 2.4v
+4. Load : 30fF
 5. operating frequency: 100MHz
 
 # Schematic
